@@ -1,4 +1,4 @@
-The following documentation is provided by user egore. My contributions involved the addition of a new entity within the game and a critical analysis of whether this addition addressed my problem statement, the shortcomings of existing solutions, and achieved the goal of my proposed solution.
+The following documentation is provided by user egore. My contributions involved the addition of a new entity within the game and a critical analysis of whether this addition addressed my problem statement, the shortcomings of existing solutions, and achieved the goal of my proposed solution. Required software includes recent versions of Godot Engine and Blender.
 
 # OpenStreetMap Racer
 
